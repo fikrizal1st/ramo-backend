@@ -1,0 +1,16 @@
+
+python-socketio
+psycopg2-binary
+fastapi
+uvicorn
+APScheduler>=3.10,<4.0
+python-multipart
+websocket-client
+google-generativeai
+google-genai
+
+Requests==2.31.0
+click==8.1.8
+jmespath==1.0.1
+loguru==0.7.3
+vaderSentiment

@@ -1,0 +1,101 @@
+{
+    "caption": "",
+    "video_url": "",
+    "comments": [
+        {
+            "comment_id": "7711351126906700562",
+            "username": "a.s67164",
+            "nickname": "A.S",
+            "comment": "masih ada ka",
+            "create_time": "2026-11-23T20:01:01",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/0e1a1973793f558a082f1632434568ca~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=737095f9&x-expires=1795525200&x-signature=hfKTCyfQAaleh7673zGY5fB%2Fh%2FM%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 1,
+            "replies": [
+                {
+                    "comment_id": "7711352009786344210",
+                    "username": "taadip",
+                    "nickname": "TaaDip",
+                    "comment": "masih",
+                    "create_time": "2026-11-23T20:04:24",
+                    "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/39401c502cab78fb6603dd20cdb3c459~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=5ab113da&x-expires=1795525200&x-signature=ZPVlMlLRpyCy2vLa%2F4a1vp%2FO42w%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+                    "total_reply": null,
+                    "replies": [],
+                    "sentiment": {
+                        "compound": 0.0,
+                        "pos": 0.0,
+                        "neu": 1.0,
+                        "neg": 0.0,
+                        "label": "neutral"
+                    }
+                }
+            ],
+            "sentiment": {
+                "compound": 0.0,
+                "pos": 0.0,
+                "neu": 1.0,
+                "neg": 0.0,
+                "label": "neutral"
+            }
+        },
+        {
+            "comment_id": "7711344747101471494",
+            "username": "avinvernanda",
+            "nickname": "avinvernanda",
+            "comment": "bisa kirim\" bang",
+            "create_time": "2026-11-23T19:36:16",
+            "avatar": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/6355339d691c93935c6248ebaba94f80~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=740797b5&x-expires=1795525200&x-signature=8bm0f37aHKrKhpnFaTrnkiP2UGk%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 1,
+            "replies": [
+                {
+                    "comment_id": "7711352010041230088",
+                    "username": "taadip",
+                    "nickname": "TaaDip",
+                    "comment": "bisaa",
+                    "create_time": "2026-11-23T20:04:22",
+                    "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/39401c502cab78fb6603dd20cdb3c459~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=5ab113da&x-expires=1795525200&x-signature=ZPVlMlLRpyCy2vLa%2F4a1vp%2FO42w%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+                    "total_reply": null,
+                    "replies": [],
+                    "sentiment": {
+                        "compound": 0.0,
+                        "pos": 0.0,
+                        "neu": 1.0,
+                        "neg": 0.0,
+                        "label": "neutral"
+                    }
+                }
+            ],
+            "sentiment": {
+                "compound": 0.0,
+                "pos": 0.0,
+                "neu": 1.0,
+                "neg": 0.0,
+                "label": "neutral"
+            }
+        },
+        {
+            "comment_id": "7711352180477264647",
+            "username": "a.s67164",
+            "nickname": "A.S",
+            "comment": "saya udh dm om",
+            "create_time": "2026-11-23T20:05:02",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/0e1a1973793f558a082f1632434568ca~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=737095f9&x-expires=1795525200&x-signature=hfKTCyfQAaleh7673zGY5fB%2Fh%2FM%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 0,
+            "replies": [],
+            "sentiment": {
+                "compound": 0.0,
+                "pos": 0.0,
+                "neu": 1.0,
+                "neg": 0.0,
+                "label": "neutral"
+            }
+        }
+    ],
+    "has_more": 0,
+    "total_comments": 3,
+    "search_video": "samsung",
+    "keywords": [
+        "bagus",
+        "suka",
+        "mantap"
+    ]
+}

@@ -1,0 +1,198 @@
+{
+    "caption": "",
+    "video_url": "",
+    "comments": [
+        {
+            "comment_id": "7697482695887176500",
+            "username": "wakingah902",
+            "nickname": "Berzaya",
+            "comment": "ga bisa belanja dsni",
+            "create_time": "2026-10-17T11:04:27",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/8d130aac84b7bf920a4767b23cbaf57f~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=cabaded7&x-expires=1795568400&x-signature=J0j0wKpRDneqsrPL8ycRG1iD3Fg%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 3,
+            "replies": [
+                {
+                    "comment_id": "7697501800103445255",
+                    "username": "anygoodlooks",
+                    "nickname": "anygoodlooks",
+                    "comment": "cek keranjang kuning ya",
+                    "create_time": "2026-10-17T12:18:34",
+                    "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/866869de752f0aab05a38c7914275b43~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=ea127aea&x-expires=1795568400&x-signature=S4eJwuedbfBBlCADSBn3fodLKx4%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+                    "total_reply": null,
+                    "replies": [],
+                    "sentiment": {
+                        "compound": 0.0,
+                        "pos": 0.0,
+                        "neu": 1.0,
+                        "neg": 0.0,
+                        "label": "neutral"
+                    }
+                },
+                {
+                    "comment_id": "7706698903336649493",
+                    "username": "tanpaadana",
+                    "nickname": "tanpanama",
+                    "comment": "gk ad keranjng kuning nyh",
+                    "create_time": "2026-11-11T07:13:35",
+                    "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/9350fc7c43c81cdf6485499be595f96d~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=821a8dc8&x-expires=1795568400&x-signature=%2FcgMrqth%2BC49ncFIWseMi99LUDg%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+                    "total_reply": null,
+                    "replies": [],
+                    "sentiment": {
+                        "compound": 0.0,
+                        "pos": 0.0,
+                        "neu": 1.0,
+                        "neg": 0.0,
+                        "label": "neutral"
+                    }
+                }
+            ],
+            "sentiment": {
+                "compound": 0.0,
+                "pos": 0.0,
+                "neu": 1.0,
+                "neg": 0.0,
+                "label": "neutral"
+            }
+        },
+        {
+            "comment_id": "7710876184985781000",
+            "username": "user2136680042727",
+            "nickname": "user2136680042727",
+            "comment": "gemoy",
+            "create_time": "2026-11-22T13:22:49",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=f5f28b96&x-expires=1795568400&x-signature=Q23V%2B%2Fmw%2BCytHD%2BWDzao0HCavoc%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 0,
+            "replies": [],
+            "sentiment": {
+                "compound": 0.0,
+                "pos": 0.0,
+                "neu": 1.0,
+                "neg": 0.0,
+                "label": "neutral"
+            }
+        },
+        {
+            "comment_id": "7704539129401737990",
+            "username": "rinimmaeongky",
+            "nickname": "Rini mamae ongky",
+            "comment": "umur 8 THN berapa kak",
+            "create_time": "2026-11-05T11:31:22",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/d72b84b90ed1c2f04d237d9d899a7be2~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=451c2472&x-expires=1795568400&x-signature=UndM7Ch4njosCEFDinb07AiCDt4%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 0,
+            "replies": [],
+            "sentiment": {
+                "compound": 0.0,
+                "pos": 0.0,
+                "neu": 1.0,
+                "neg": 0.0,
+                "label": "neutral"
+            }
+        },
+        {
+            "comment_id": "7708339313009722113",
+            "username": "nor.wati432",
+            "nickname": "sasya p",
+            "comment": "mana kranjang nya kk",
+            "create_time": "2026-11-15T17:13:44",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/c861683c3d7225882341602a298f4ac5~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=a68029d8&x-expires=1795568400&x-signature=GYICiuNFdRKYdoPvv2Jl7Q7zlvo%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 0,
+            "replies": [],
+            "sentiment": {
+                "compound": 0.3612,
+                "pos": 0.455,
+                "neu": 0.545,
+                "neg": 0.0,
+                "label": "positive"
+            }
+        },
+        {
+            "comment_id": "7704327474260181768",
+            "username": "linda.purnama.sar71",
+            "nickname": "Zasss✨💫",
+            "comment": "umur 5 tahun berapaan kk",
+            "create_time": "2026-11-04T21:47:36",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/f3ba48f232086608c2562c331305083f~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=4a67c12b&x-expires=1795568400&x-signature=zZ1rwjeqCLKgUNmc9vCio9s%2BCyo%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 0,
+            "replies": [],
+            "sentiment": {
+                "compound": 0.3612,
+                "pos": 0.385,
+                "neu": 0.615,
+                "neg": 0.0,
+                "label": "positive"
+            }
+        },
+        {
+            "comment_id": "7708777030027936533",
+            "username": "user118967732",
+            "nickname": "Elfira🎀🎂",
+            "comment": "8 tahun",
+            "create_time": "2026-11-16T21:33:41",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/12f62cedbae425b963ead2e2fe00852b~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=bbd7eff3&x-expires=1795568400&x-signature=E%2FY5Ipr90JztB2T2T9O8TdTOTBs%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 0,
+            "replies": [],
+            "sentiment": {
+                "compound": 0.0,
+                "pos": 0.0,
+                "neu": 1.0,
+                "neg": 0.0,
+                "label": "neutral"
+            }
+        },
+        {
+            "comment_id": "7704984787811631890",
+            "username": "siticholimah659",
+            "nickname": "siticholimah659",
+            "comment": "gk ada kranjang kuningx kk",
+            "create_time": "2026-11-06T16:19:36",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/6e46f841530b9815f4e438bed70bc542~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=483ef4e1&x-expires=1795568400&x-signature=d5tI7U%2BtEPOZj7msUjBaNWm865c%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 0,
+            "replies": [],
+            "sentiment": {
+                "compound": 0.3612,
+                "pos": 0.385,
+                "neu": 0.615,
+                "neg": 0.0,
+                "label": "positive"
+            }
+        },
+        {
+            "comment_id": "7710663039448285973",
+            "username": "m8647120",
+            "nickname": "M",
+            "comment": "L",
+            "create_time": "2026-11-21T23:30:55",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=f5f28b96&x-expires=1795568400&x-signature=Q23V%2B%2Fmw%2BCytHD%2BWDzao0HCavoc%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 0,
+            "replies": [],
+            "sentiment": {
+                "compound": 0.4588,
+                "pos": 1.0,
+                "neu": 0.0,
+                "neg": 0.0,
+                "label": "positive"
+            }
+        },
+        {
+            "comment_id": "7711001055676449557",
+            "username": "karmila.desmi.put",
+            "nickname": "sopi ❤️🥰",
+            "comment": "@",
+            "create_time": "2026-11-22T21:22:26",
+            "avatar": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/cc407f65c77a40759061b741ce83f537~tplv-tiktokx-cropcenter:100:100.jpg?dr=14579&refresh_token=da1290cb&x-expires=1795568400&x-signature=PmgCYwUR7C8pAIDyP2mOWx8vqjQ%3D&t=4d5b0474&ps=13740610&shp=30310797&shcp=ff37627b&idc=my2",
+            "total_reply": 0,
+            "replies": [],
+            "sentiment": {
+                "compound": 0.0,
+                "pos": 0.0,
+                "neu": 1.0,
+                "neg": 0.0,
+                "label": "neutral"
+            }
+        }
+    ],
+    "has_more": 0,
+    "total_comments": 9,
+    "search_video": "baju",
+    "keywords": []
+}
